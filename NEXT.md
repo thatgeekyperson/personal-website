@@ -1,9 +1,10 @@
 # NEXT.md - Active Priorities
 
 ## Active Tasks
-- [ ] **SEO Expansion**: Add OpenGraph and Twitter card meta tags to the playbook fix list.
+- (none — pick from backlog)
 
 ## Recent Completions
+- [x] **SEO Expansion**: Added static OpenGraph + Twitter card tags to `index.html` with a generated 1200×630 `public/og-image.png` (plan 11). Playbook route rejected: no Lighthouse audit exists for these tags, so a playbook fix would never trigger.
 - [x] **Test Hardening**: Added unit tests for `scripts/lighthouse-playbook.js` covering all 8 playbook fixes (`src/test/lighthouse-playbook.test.ts`).
 - [x] **Mobile Audit**: Integrated mobile and desktop sequential Lighthouse passes in `deploy-optimize.js`, both gated against thresholds (first CI exercise pending next push).
 - [x] **Documentation Hardening**: Consolidated tech stack and pipeline logic into `AGENT.md`.

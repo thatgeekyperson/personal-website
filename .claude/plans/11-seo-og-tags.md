@@ -40,10 +40,10 @@ Single-page site → one global tag set is correct; no SSR or react-helmet neede
 
 ## Task checklist
 
-- [ ] TDD: write failing `meta-tags.test.ts`, then add tags to `index.html` to green
-- [ ] Build `scripts/og-card.html`; generate + commit `public/og-image.png`; verify 1200×630
-- [ ] `npm test` + `npm run build` clean
-- [ ] Update NEXT.md
+- [x] TDD: write failing `meta-tags.test.ts`, then add tags to `index.html` to green
+- [x] Build `scripts/og-card.html`; generate + commit `public/og-image.png`; verify 1200×630
+- [x] `npm test` + `npm run build` clean
+- [x] Update NEXT.md
 - [ ] Pre-push review gate (subagent review → `.claude/reviews/`), push, watch CI
 - [ ] Verify live: curl prod HTML for tags; `og-image.png` returns 200 image/png
 

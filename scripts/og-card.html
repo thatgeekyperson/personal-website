@@ -1,0 +1,73 @@
+<!doctype html>
+<!--
+  Source for public/og-image.png (1200×630 social preview card).
+  Regenerate with:
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+      --headless --screenshot=public/og-image.png --window-size=1200,630 \
+      --hide-scrollbars --virtual-time-budget=5000 scripts/og-card.html
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        width: 1200px;
+        height: 630px;
+        font-family: 'Inter', system-ui, sans-serif;
+        background: linear-gradient(135deg, #ffffff 0%, #f9fafb 60%, #eff6ff 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 96px;
+        position: relative;
+        overflow: hidden;
+      }
+      .accent-bar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 12px;
+        background: #2563eb;
+      }
+      .name {
+        font-size: 76px;
+        font-weight: 700;
+        color: #111827;
+        letter-spacing: -0.02em;
+      }
+      .tagline {
+        margin-top: 24px;
+        font-size: 34px;
+        font-weight: 500;
+        color: #4b5563;
+      }
+      .domain {
+        margin-top: 56px;
+        font-size: 28px;
+        font-weight: 600;
+        color: #2563eb;
+      }
+      .glow {
+        position: absolute;
+        right: -160px;
+        bottom: -160px;
+        width: 520px;
+        height: 520px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(37, 99, 235, 0.12) 0%, rgba(37, 99, 235, 0) 70%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="accent-bar"></div>
+    <div class="glow"></div>
+    <div class="name">Manan Khasgiwale</div>
+    <div class="tagline">Software engineer — data pipelines</div>
+    <div class="domain">manankhasgiwale.xyz</div>
+  </body>
+</html>
