@@ -9,7 +9,7 @@ A minimal, production-ready personal website built with React, Vite, TypeScript,
 ## Documentation (SSoT)
 This repository follows the **Hub and Spoke** documentation model. 
 
-- **AGENT.md**: The Single Source of Truth for architecture, tech stack, and logic.
+- **AGENTS.md**: The Single Source of Truth for architecture, tech stack, and logic.
 - **plans/**: Architecture Decision Records (ADRs) for each development phase.
 
 ## Tech Stack Highlights
@@ -18,4 +18,4 @@ This repository follows the **Hub and Spoke** documentation model.
 - **TypeScript**
 - **Vitest** for testing
 
-For full technical specifications, constraints, and pipeline logic, refer to [AGENT.md](./AGENT.md).
+For full technical specifications, constraints, and pipeline logic, refer to [AGENTS.md](./AGENTS.md).
