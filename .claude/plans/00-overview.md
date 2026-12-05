@@ -22,7 +22,7 @@ Document all architecture decisions before any code is written. This file is the
 - **Font:** Inter (Google Fonts)
 - **Page structure:** Single-page with scroll anchors (`#hero`, `#about`, `#projects`) — no sub-routes in v1
 
-## Constraints (from AGENT.md)
+## Constraints (from AGENTS.md)
 
 1. All documents updated after each iteration
 2. No code execution until plan finalized and docs updated
