@@ -85,3 +85,5 @@ vercel.json         # SPA routing config for Vercel
 
 ## Active Plans
 Active feature plans and step-by-step tasks are located in the `./.claude/plans/` directory.
+
+The project roadmap (Active Priorities / Backlog / Milestones) lives in [`NEXT.md`](./NEXT.md). Update it when you finish or defer work. Cross-project items live in `~/Downloads/Coding/Python/StandardLibrary/NEXT.md`.
