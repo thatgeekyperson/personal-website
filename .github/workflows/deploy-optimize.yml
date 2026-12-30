@@ -3,6 +3,11 @@ name: Deploy & Optimize
 on:
   push:
     branches: [main]
+    # Docs-only pushes (AGENTS.md, NEXT.md, review files...) don't redeploy production.
+    # Use workflow_dispatch to force a deploy.
+    paths-ignore:
+      - '**.md'
+      - '.claude/**'
   workflow_dispatch:
 
 jobs:
